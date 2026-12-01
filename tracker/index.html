@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prep Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Frontend Prep Tracker</h1>
+      <nav class="tabs" role="tablist" aria-label="Views">
+        <button role="tab" data-view="today" aria-selected="true">Today</button>
+        <button role="tab" data-view="dashboard" aria-selected="false">Dashboard</button>
+        <button role="tab" data-view="plan" aria-selected="false">Plan</button>
+        <button role="tab" data-view="sections" aria-selected="false">Sections</button>
+      </nav>
+      <span id="timer-pill" class="timer-pill" hidden><span class="dot" aria-hidden="true"></span><span id="timer-pill-text"></span></span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="view" aria-live="polite"></div>
+
+    <footer class="data">
+      <span>Data is saved in this browser only.</span>
+      <span class="spacer"></span>
+      <button class="btn sm" id="export">Export backup</button>
+      <label class="btn sm" for="import-file">Import backup</label>
+      <input type="file" id="import-file" accept="application/json" class="visually-hidden">
+      <button class="btn sm" id="reset">Reset all</button>
+    </footer>
+  </main>
+
+  <script src="plan-data.js"></script>
+  <script src="metrics.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

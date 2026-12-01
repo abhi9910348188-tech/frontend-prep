@@ -1,0 +1,12 @@
+{
+  "name": "frontend-prep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "15-day frontend interview plan, practice code and a progress tracker",
+  "scripts": {
+    "start": "npx --yes serve tracker -l 4173",
+    "plan:md": "node scripts/build-plan-md.mjs",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "practice": "node --test \"practice/**/*.mjs\""
+  }
+}
