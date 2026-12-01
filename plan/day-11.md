@@ -2,6 +2,17 @@
 
 Question-bank sections: 12 · Machine-coding build: **Discord-style chat**
 
+## Your files
+
+- [system-design/day-11-news-feed.md](../practice/system-design/day-11-news-feed.md)
+- [system-design/day-11-autocomplete-component.md](../practice/system-design/day-11-autocomplete-component.md)
+- [system-design/day-11-chat-app.md](../practice/system-design/day-11-chat-app.md)
+- [system-design/day-11-12-architecture-topics.md](../practice/system-design/day-11-12-architecture-topics.md)
+- [machine-coding/src/builds/11-discord-chat/index.tsx](../practice/machine-coding/src/builds/11-discord-chat/index.tsx)
+- [dsa/day-11-validate-boards.mjs](../practice/dsa/day-11-validate-boards.mjs)
+
+Run today's JS and DSA tests: `npm run day -- 11` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Design: infinite news feed with ads; autocomplete component API (UiPath); real-time chat with optimistic updates, presence, typing (Discord)

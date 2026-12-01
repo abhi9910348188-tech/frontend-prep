@@ -56,6 +56,16 @@
     return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(r).padStart(2, "0");
   }
   function round1(x) { return Math.round(x * 10) / 10; }
+
+  // ---------- repo links ----------
+  var REPO_KEY = "fe-prep-repo-path";
+  // Opened as a local file → we know where the repo is. On the live site, the user sets it once.
+  function repoRoot() {
+    if (location.protocol === "file:") return decodeURIComponent(location.pathname).replace(/\/tracker\/(index\.html)?$/, "");
+    return (localStorage.getItem(REPO_KEY) || "").trim().replace(/\/$/, "");
+  }
+  function vscodeLink(root, path) { return "vscode://file" + encodeURI(root + "/" + path); }
+  function githubLink(path) { return PLAN.repoUrl + "/blob/main/" + encodeURI(path); }
   function rateClass(r, good, warn) { return r >= good ? "good" : r >= warn ? "warn" : "bad"; }
 
   // ---------- timer ----------
@@ -160,6 +170,20 @@
     // Tasks
     html += '<section class="card"><h2>Tasks <span class="sub">· ' + st.tasksDone + "/" + st.tasksTotal + " · build: " + esc(d.build) + "</span></h2>" +
       '<ul class="tasks">' + d.tasks.map(function (x) { return taskItem(x); }).join("") + "</ul></section>";
+
+    // Files
+    if (d.files && d.files.length) {
+      var root = repoRoot();
+      html += '<section class="card"><h2>Your files <span class="sub">· code and save them in VS Code</span></h2><ul class="files">' +
+        d.files.map(function (f) {
+          var name = f.split("/").slice(-2).join("/");
+          return '<li><code title="' + esc(f) + '">' + esc(name) + '</code><span class="links">' +
+            (root ? '<a href="' + esc(vscodeLink(root, f)) + '">VS Code</a>' : "") +
+            '<a href="' + esc(githubLink(f)) + '" target="_blank" rel="noopener">GitHub</a></span></li>';
+        }).join("") + "</ul>" +
+        (root ? "" : '<p class="small muted" style="margin:8px 0 0">Set your repo folder at the bottom of this page to get Open in VS Code links.</p>') +
+        "</section>";
+    }
 
     // Time blocks
     html += '<section class="card"><h2>Time blocks <span class="sub">· ' + fmt(st.focusMinutes) + " of " + fmt(st.plannedMinutes) + "</span></h2><div class=\"blocks\">";
@@ -492,6 +516,19 @@
     state = normalize({});
     save(); render();
   });
+
+  // Repo folder (only needed on the live site; a local file knows its own path).
+  (function () {
+    var wrap = document.getElementById("repo-path-wrap");
+    var input = document.getElementById("repo-path");
+    if (location.protocol === "file:") return;
+    wrap.hidden = false;
+    input.value = localStorage.getItem(REPO_KEY) || "";
+    input.addEventListener("change", function () {
+      localStorage.setItem(REPO_KEY, input.value.trim());
+      render();
+    });
+  })();
 
   // Keep tabs in sync if the tracker is open in two windows.
   window.addEventListener("storage", function (e) {

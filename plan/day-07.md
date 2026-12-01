@@ -2,6 +2,14 @@
 
 Question-bank sections: 4 · Machine-coding build: **Config-driven data table + portal modal**
 
+## Your files
+
+- [machine-coding/src/builds/07-data-table/index.tsx](../practice/machine-coding/src/builds/07-data-table/index.tsx)
+- [dsa/day-07-coin-change.mjs](../practice/dsa/day-07-coin-change.mjs)
+- [notes/04-react.md](../practice/notes/04-react.md)
+
+Run today's JS and DSA tests: `npm run day -- 7` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Context, Redux vs Zustand vs MobX vs Recoil, client vs server state, React Query/SWR, RSC vs SSR, Suspense, offline cart state, memory leaks, React Native (1 page)

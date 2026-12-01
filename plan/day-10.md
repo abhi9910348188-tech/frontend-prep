@@ -2,6 +2,16 @@
 
 Question-bank sections: 7, 8 · Machine-coding build: **Accessible typeahead**
 
+## Your files
+
+- [machine-coding/src/builds/10-typeahead/index.tsx](../practice/machine-coding/src/builds/10-typeahead/index.tsx)
+- [dsa/day-10-longest-grid-path.mjs](../practice/dsa/day-10-longest-grid-path.mjs)
+- [notes/07-performance.md](../practice/notes/07-performance.md)
+- [notes/08-accessibility.md](../practice/notes/08-accessibility.md)
+- [behavioral/STORIES.md](../practice/behavioral/STORIES.md)
+
+Run today's JS and DSA tests: `npm run day -- 10` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Perf: slow-page diagnosis, Core Web Vitals (INP), LCP 6.2 s, CLS after deploy, 280 KB moment.js, code splitting, 10k rows (virtualization, workers)

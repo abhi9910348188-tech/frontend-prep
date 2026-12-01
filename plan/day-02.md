@@ -2,6 +2,19 @@
 
 Question-bank sections: 1, 2, 3 · Machine-coding build: **Toast notifications**
 
+## Your files
+
+- [js/day-02/bind.mjs](../practice/js/day-02/bind.mjs)
+- [js/day-02/event-emitter.mjs](../practice/js/day-02/event-emitter.mjs)
+- [js/day-02/get-elements-by-class-name.mjs](../practice/js/day-02/get-elements-by-class-name.mjs)
+- [js/day-02/my-map.mjs](../practice/js/day-02/my-map.mjs)
+- [dsa/day-02-stock-span.mjs](../practice/dsa/day-02-stock-span.mjs)
+- [machine-coding/src/builds/02-toast/index.tsx](../practice/machine-coding/src/builds/02-toast/index.tsx)
+- [notes/01-javascript-concepts.md](../practice/notes/01-javascript-concepts.md)
+- [notes/03-output-prediction.md](../practice/notes/03-output-prediction.md)
+
+Run today's JS and DSA tests: `npm run day -- 2` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** this, call/apply/bind, a class method losing this (compare fixes), prototype chain, Object.create, __proto__, bubbling, capturing, delegation

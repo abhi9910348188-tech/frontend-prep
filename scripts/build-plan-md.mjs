@@ -28,6 +28,12 @@ for (const d of PLAN.days) {
 
 Question-bank sections: ${d.sections.join(", ")} · Machine-coding build: **${d.build}**
 
+## Your files
+
+${(d.files || []).map((f) => `- [${f.replace(/^practice\//, "")}](../${f})`).join("\n")}
+
+Run today's JS and DSA tests: \`npm run day -- ${d.day}\` · Machine coding: \`npm run mc\`
+
 ## Tasks
 
 ${d.tasks.map((t) => `- [ ] **${blockLabel[t.block]}:** ${t.text}`).join("\n")}

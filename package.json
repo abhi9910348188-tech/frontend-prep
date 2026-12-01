@@ -5,8 +5,14 @@
   "description": "15-day frontend interview plan, practice code and a progress tracker",
   "scripts": {
     "start": "npx --yes serve tracker -l 4173",
-    "plan:md": "node scripts/build-plan-md.mjs",
     "test": "node --test \"tests/**/*.test.mjs\"",
-    "practice": "node --test \"practice/**/*.mjs\""
+    "plan:md": "node scripts/build-plan-md.mjs",
+    "day": "node scripts/run-day.mjs",
+    "js": "node --test \"practice/js/**/*.test.mjs\"",
+    "dsa": "node --test \"practice/dsa/*.test.mjs\"",
+    "mc": "npm --prefix practice/machine-coding run dev",
+    "mc:test": "npm --prefix practice/machine-coding test",
+    "mc:types": "npm --prefix practice/machine-coding run typecheck:exercises",
+    "setup": "npm --prefix practice/machine-coding install"
   }
 }

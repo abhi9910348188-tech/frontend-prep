@@ -1,0 +1,14 @@
+{
+  // Practice like the interview: no AI inline completions in this repo. Flip these to true when not practising.
+  "editor.inlineSuggest.enabled": false,
+  "github.copilot.enable": { "*": false },
+
+  // Node test runner (practice/js, practice/dsa, tests) shows up in the Testing sidebar.
+  "nodejs-testing.include": ["./practice/js", "./practice/dsa", "./tests"],
+
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "prettier.printWidth": 120,
+  "files.exclude": { "**/node_modules": true },
+  "search.exclude": { "**/node_modules": true, "**/dist": true }
+}

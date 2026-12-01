@@ -2,6 +2,15 @@
 
 Question-bank sections: 16 · Machine-coding build: **Unseen build in 90 min**
 
+## Your files
+
+- [machine-coding/src/builds/15-game-2048/index.tsx](../practice/machine-coding/src/builds/15-game-2048/index.tsx)
+- [machine-coding/src/builds/15-spreadsheet/index.tsx](../practice/machine-coding/src/builds/15-spreadsheet/index.tsx)
+- [machine-coding/src/builds/15-checkerboard/index.tsx](../practice/machine-coding/src/builds/15-checkerboard/index.tsx)
+- [system-design/TEMPLATE.md](../practice/system-design/TEMPLATE.md)
+
+Run today's JS and DSA tests: `npm run day -- 15` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **JS coding:** 09:00–10:00 JS mock: 2 unseen polyfills + 5 output questions

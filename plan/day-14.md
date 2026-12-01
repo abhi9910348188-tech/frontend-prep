@@ -2,6 +2,13 @@
 
 Question-bank sections: 15, 16 · Machine-coding build: **Kanban with drag and drop**
 
+## Your files
+
+- [behavioral/STORIES.md](../practice/behavioral/STORIES.md)
+- [machine-coding/src/builds/14-kanban/index.tsx](../practice/machine-coding/src/builds/14-kanban/index.tsx)
+
+Run today's JS and DSA tests: `npm run day -- 14` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Write 8 STAR stories: failure, conflict, ownership, end-to-end project, proud project, what went wrong, mentoring, perf win

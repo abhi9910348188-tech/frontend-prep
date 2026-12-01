@@ -2,6 +2,21 @@
 
 Question-bank sections: 1, 2 · Machine-coding build: **File explorer**
 
+## Your files
+
+- [js/day-04/count-comments.mjs](../practice/js/day-04/count-comments.mjs)
+- [js/day-04/deep-clone.mjs](../practice/js/day-04/deep-clone.mjs)
+- [js/day-04/flat.mjs](../practice/js/day-04/flat.mjs)
+- [js/day-04/flatten-priority.mjs](../practice/js/day-04/flatten-priority.mjs)
+- [js/day-04/reduce.mjs](../practice/js/day-04/reduce.mjs)
+- [js/day-04/remove-circular.mjs](../practice/js/day-04/remove-circular.mjs)
+- [js/day-04/stringify.mjs](../practice/js/day-04/stringify.mjs)
+- [dsa/day-04-longest-increasing-subsequence.mjs](../practice/dsa/day-04-longest-increasing-subsequence.mjs)
+- [machine-coding/src/builds/04-file-explorer/index.tsx](../practice/machine-coding/src/builds/04-file-explorer/index.tsx)
+- [notes/01-javascript-concepts.md](../practice/notes/01-javascript-concepts.md)
+
+Run today's JS and DSA tests: `npm run day -- 4` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Module systems, what a bundler does, DI in Webpack, currying and memoization theory

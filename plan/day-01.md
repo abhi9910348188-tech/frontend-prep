@@ -2,6 +2,20 @@
 
 Question-bank sections: 1, 2, 3 · Machine-coding build: **Stopwatch**
 
+## Your files
+
+- [js/day-01/curry.mjs](../practice/js/day-01/curry.mjs)
+- [js/day-01/debounce.mjs](../practice/js/day-01/debounce.mjs)
+- [js/day-01/memoize.mjs](../practice/js/day-01/memoize.mjs)
+- [js/day-01/throttle.mjs](../practice/js/day-01/throttle.mjs)
+- [dsa/day-01-product-except-self.mjs](../practice/dsa/day-01-product-except-self.mjs)
+- [machine-coding/src/builds/01-stopwatch/index.tsx](../practice/machine-coding/src/builds/01-stopwatch/index.tsx)
+- [machine-coding/vanilla/stopwatch/app.js](../practice/machine-coding/vanilla/stopwatch/app.js)
+- [notes/01-javascript-concepts.md](../practice/notes/01-javascript-concepts.md)
+- [notes/03-output-prediction.md](../practice/notes/03-output-prediction.md)
+
+Run today's JS and DSA tests: `npm run day -- 1` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** var/let/const, scope and hoisting, execution context, closures (and memory leaks in SPAs), setTimeout in a for loop, == vs ===

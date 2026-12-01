@@ -2,6 +2,18 @@
 
 Question-bank sections: 1, 2, 3 · Machine-coding build: **Debounced search + AbortController**
 
+## Your files
+
+- [js/day-03/promise-combinators.mjs](../practice/js/day-03/promise-combinators.mjs)
+- [js/day-03/run-with-limit.mjs](../practice/js/day-03/run-with-limit.mjs)
+- [js/day-03/set-all-timeout.mjs](../practice/js/day-03/set-all-timeout.mjs)
+- [dsa/day-03-min-platforms.mjs](../practice/dsa/day-03-min-platforms.mjs)
+- [machine-coding/src/builds/03-debounced-search/index.tsx](../practice/machine-coding/src/builds/03-debounced-search/index.tsx)
+- [notes/01-javascript-concepts.md](../practice/notes/01-javascript-concepts.md)
+- [notes/03-output-prediction.md](../practice/notes/03-output-prediction.md)
+
+Run today's JS and DSA tests: `npm run day -- 3` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Event loop, microtasks vs macrotasks, queueMicrotask vs setTimeout, Promises, Promise.all vs allSettled

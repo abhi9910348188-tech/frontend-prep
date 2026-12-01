@@ -2,6 +2,18 @@
 
 Question-bank sections: 6 · Machine-coding build: **Vanilla widgets + nested comments**
 
+## Your files
+
+- [machine-coding/vanilla/accordion/app.js](../practice/machine-coding/vanilla/accordion/app.js)
+- [machine-coding/vanilla/tabs/app.js](../practice/machine-coding/vanilla/tabs/app.js)
+- [machine-coding/vanilla/star-rating/app.js](../practice/machine-coding/vanilla/star-rating/app.js)
+- [machine-coding/vanilla/carousel/app.js](../practice/machine-coding/vanilla/carousel/app.js)
+- [machine-coding/vanilla/nested-comments/app.js](../practice/machine-coding/vanilla/nested-comments/app.js)
+- [dsa/day-09-word-search-trie.mjs](../practice/dsa/day-09-word-search-trie.mjs)
+- [notes/06-html-css-browser.md](../practice/notes/06-html-css-browser.md)
+
+Run today's JS and DSA tests: `npm run day -- 9` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** All 18 of section 6: semantic HTML, left vs transform, async vs defer, specificity, stacking context, Grid vs Flex (auto-fill/minmax), container queries, paint/layout/composite, URL → pixels, CORS, cache headers

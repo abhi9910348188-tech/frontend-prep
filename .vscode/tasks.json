@@ -1,0 +1,25 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Test current file (watch)",
+      "type": "shell",
+      "command": "node --test --watch \"${file}\"",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "Machine coding: dev server",
+      "type": "shell",
+      "command": "npm run mc",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "Tracker: open",
+      "type": "shell",
+      "command": "open tracker/index.html",
+      "problemMatcher": []
+    }
+  ]
+}

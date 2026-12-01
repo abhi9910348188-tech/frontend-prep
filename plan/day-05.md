@@ -2,6 +2,19 @@
 
 Question-bank sections: 2, 3 · Machine-coding build: **Todo with end date**
 
+## Your files
+
+- [js/day-05/cached-fetcher.mjs](../practice/js/day-05/cached-fetcher.mjs)
+- [js/day-05/command-history.mjs](../practice/js/day-05/command-history.mjs)
+- [js/day-05/kv-metrics.mjs](../practice/js/day-05/kv-metrics.mjs)
+- [js/day-05/rate-limiter.mjs](../practice/js/day-05/rate-limiter.mjs)
+- [js/day-05/snapshot-set.mjs](../practice/js/day-05/snapshot-set.mjs)
+- [dsa/day-05-lfu-cache.mjs](../practice/dsa/day-05-lfu-cache.mjs)
+- [machine-coding/src/builds/05-todo/index.tsx](../practice/machine-coding/src/builds/05-todo/index.tsx)
+- [notes/03-output-prediction.md](../practice/notes/03-output-prediction.md)
+
+Run today's JS and DSA tests: `npm run day -- 5` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **JS coding:** Rate limiter: fixed/sliding window, token/leaky bucket (Google L5); request cache with dedupe (Fancode); undo/redo (Snowflake); snapshot Set (Databricks)

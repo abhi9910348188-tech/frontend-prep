@@ -2,6 +2,19 @@
 
 Question-bank sections: 4 · Machine-coding build: **Multiple counters + grid of lights**
 
+## Your files
+
+- [machine-coding/src/hooks/useDebounce.ts](../practice/machine-coding/src/hooks/useDebounce.ts)
+- [machine-coding/src/hooks/usePrevious.ts](../practice/machine-coding/src/hooks/usePrevious.ts)
+- [machine-coding/src/hooks/useLocalStorage.ts](../practice/machine-coding/src/hooks/useLocalStorage.ts)
+- [machine-coding/src/hooks/useFetch.ts](../practice/machine-coding/src/hooks/useFetch.ts)
+- [machine-coding/src/builds/06-counters/index.tsx](../practice/machine-coding/src/builds/06-counters/index.tsx)
+- [machine-coding/src/builds/06-grid-of-lights/index.tsx](../practice/machine-coding/src/builds/06-grid-of-lights/index.tsx)
+- [dsa/day-06-max-sum-equal-ends.mjs](../practice/dsa/day-06-max-sum-equal-ends.mjs)
+- [notes/04-react.md](../practice/notes/04-react.md)
+
+Run today's JS and DSA tests: `npm run day -- 6` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** State change walkthrough, re-renders, reconciliation and keys, Fiber, virtual DOM critique, Shadow vs virtual DOM, rules of hooks, useRef vs useState, useEffect misuse, stale closures, useMemo/useCallback/React.memo

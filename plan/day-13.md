@@ -2,6 +2,15 @@
 
 Question-bank sections: 9, 13, 14 · Machine-coding build: **Tic Tac Toe M×N with tests**
 
+## Your files
+
+- [notes/09-testing-tooling-process.md](../practice/notes/09-testing-tooling-process.md)
+- [notes/13-scenarios-debugging.md](../practice/notes/13-scenarios-debugging.md)
+- [notes/14-ai-era.md](../practice/notes/14-ai-era.md)
+- [machine-coding/src/builds/13-tic-tac-toe/index.tsx](../practice/machine-coding/src/builds/13-tic-tac-toe/index.tsx)
+
+Run today's JS and DSA tests: `npm run day -- 13` · Machine coding: `npm run mc`
+
 ## Tasks
 
 - [ ] **Concepts:** Section 9: fetch-on-mount test, test pyramid, fast E2E, monorepos, CI/CD + canary, flags and A/B, monitoring, Git conflicts

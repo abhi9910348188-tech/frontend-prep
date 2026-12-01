@@ -1,6 +1,9 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
+import { existsSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
 
 const require = createRequire(import.meta.url);
 const PLAN = require("../tracker/plan-data.js");
@@ -110,4 +113,10 @@ test("formatMinutes", () => {
   assert.equal(M.formatMinutes(45), "45m");
   assert.equal(M.formatMinutes(60), "1h");
   assert.equal(M.formatMinutes(645), "10h 45m");
+});
+
+test("every file listed in the plan exists", () => {
+  const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+  const missing = PLAN.days.flatMap((d) => (d.files || []).filter((f) => !existsSync(join(root, f))));
+  assert.deepEqual(missing, []);
 });
